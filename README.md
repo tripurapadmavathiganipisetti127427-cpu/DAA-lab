@@ -141,3 +141,14 @@ Kruskal’s Algorithm is a simple and efficient method for constructing a Minimu
 Its greedy approach ensures that the total cost of connecting all vertices is minimized.
 By using the Union-Find technique, the algorithm effectively prevents cycles and maintains optimal performance. 
 It is widely used in real-world applications like network design, road construction, and clustering problems.
+pratical -11:
+Summary
+The Floyd-Warshall algorithm is a Dynamic Programming algorithm used to find the shortest paths between all pairs of vertices in a weighted graph. 
+It checks all possible intermediate vertices and updates the distance matrix whenever a shorter path is found. 
+It supports negative edge weights but does not support negative-weight cycles for valid shortest paths.
+Its time complexity is \(O(V^3)\) and space complexity is \(O(V^2)\).
+
+Conclusion:
+Thus, the Floyd-Warshall algorithm was successfully implemented using Python to find the shortest distances between all pairs of vertices in a graph.
+The final shortest distance matrix was obtained by comparing direct paths with paths through intermediate vertices.
+This algorithm is useful in network routing, navigation systems, and graph-based applications.
