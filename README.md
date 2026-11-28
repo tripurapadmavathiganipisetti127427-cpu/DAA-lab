@@ -154,3 +154,12 @@ Conclusion:
 Thus, the Floyd-Warshall algorithm was successfully implemented using Python to find the shortest distances between all pairs of vertices in a graph.
 The final shortest distance matrix was obtained by comparing direct paths with paths through intermediate vertices.
 This algorithm is useful in network routing, navigation systems, and graph-based applications.
+
+Pratical -12:
+Summary:
+The Travelling Salesman Problem (TSP) is a combinatorial optimization problem in which a salesman must visit every city exactly once and return to the starting city with minimum travelling cost.
+In this program, Python's permutation function generates all possible routes. The total cost of each route is calculated, and the route with the minimum cost is selected as the optimal solution.
+Conclusion:
+Thus, the Travelling Salesman Problem was successfully implemented using Python.
+The program generates different possible routes, calculates their travelling costs, and identifies the minimum-cost route.
+This algorithm helps in understanding optimization techniques and is useful in transportation, delivery services, logistics, and route planning.
