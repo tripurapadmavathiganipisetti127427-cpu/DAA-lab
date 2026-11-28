@@ -140,8 +140,10 @@ conclusion:
 Kruskal’s Algorithm is a simple and efficient method for constructing a Minimum Spanning Tree, especially for sparse graphs.
 Its greedy approach ensures that the total cost of connecting all vertices is minimized.
 By using the Union-Find technique, the algorithm effectively prevents cycles and maintains optimal performance. 
-It is widely used in real-world applications like network design, road construction, and clustering problems.
-pratical -11:
+It is widely used in real-world applications like network design, road construction, and clustering problems
+
+
+pratical-11:
 Summary
 The Floyd-Warshall algorithm is a Dynamic Programming algorithm used to find the shortest paths between all pairs of vertices in a weighted graph. 
 It checks all possible intermediate vertices and updates the distance matrix whenever a shorter path is found. 
